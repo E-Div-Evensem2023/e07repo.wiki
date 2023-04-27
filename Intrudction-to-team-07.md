@@ -9,5 +9,6 @@
 
 |Sl no|Name|Photo|Hobbies|Address|Contact|
 |-----|----|-----|-------|-------|-------|
-|01|Samarth SK |hahj|Video games|Belagavi|9449479402|
-|02|Sakshi |
+|01|Samarth SK |hahj|Gaming,Taking|Belagavi|9449479402|
+|02|Sakshi |hfg|Dancing,cooking|Belagavi|636236126|
+|03|Sandeep |hfhg|Sleeping|Vijayapur|8431674750|

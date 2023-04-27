@@ -4,11 +4,12 @@
  An industry wishes to have automation for the Cradle to help the Hospital staff to take care of new born babies. Further they want to launch it for working women for their babies
 
 
-**MENTOR:-VIJAY RAYAR** 
+**MENTOR :- prof.Vijay rayar** 
 
 
 |Sl no|Name|Photo|Hobbies|Address|Contact|
 |-----|----|-----|-------|-------|-------|
-|01|Samarth SK |hahj|Gaming,Taking|Belagavi|9449479402|
+|01|Samarth SK |hahj|Gaming,Talking 🥇 |Belagavi|9449479402|
 |02|Sakshi |hfg|Dancing,cooking|Belagavi|636236126|
 |03|Sandeep |hfhg|Sleeping|Vijayapur|8431674750|
+|04|Rudragouda|hghf|-----|--------|000000000|

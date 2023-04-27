@@ -7,7 +7,7 @@
 **MENTOR :- prof.Vijay rayar** 
 
 
-|Sl no|Name|Photo|Hobbies|Address|Contact|
+|**Sl no**| Name|**Photo**|**Hobbies**|**Address**|**Contact**|
 |-----|----|-----|-------|-------|-------|
 |01|Samarth SK |hahj|Gaming,Talking 🥇 |Belagavi|9449479402|
 |02|Sakshi |hfg|Dancing,cooking|Belagavi|636236126|

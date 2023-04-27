@@ -4,7 +4,7 @@
  An industry wishes to have automation for the Cradle to help the Hospital staff to take care of new born babies. Further they want to launch it for working women for their babies
 
 
-**MENTOR :- prof.Vijay rayar** 
+**MENTOR :-  _prof.Vijay rayar_** 
 
 
 |**Sl no**| Name|**Photo**|**Hobbies**|**Address**|**Contact**|

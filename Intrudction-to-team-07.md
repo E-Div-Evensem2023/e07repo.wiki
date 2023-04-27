@@ -13,4 +13,4 @@
 |01|Samarth SK |hahj|Gaming,Talking 🥇 |Belagavi|9449479402|
 |02|Sakshi |hfg|Dancing,cooking|Belagavi|636236126|
 |03|Sandeep |hfhg|Sleeping|Vijayapur|8431674750|
-|04|Rudragouda|hghf|-----|--------|000000000|
+|04|Rudragouda|hghf|travelling|hukkeri|8792730033|

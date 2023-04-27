@@ -10,3 +10,4 @@
 |Sl no|Name|Photo|Hobbies|Address|Contact|
 |-----|----|-----|-------|-------|-------|
 |01|Samarth |hahj|Video games|Belagavi|9449479402|
+|02|Sakshi|

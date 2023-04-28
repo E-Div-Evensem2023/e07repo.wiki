@@ -11,6 +11,6 @@
 |**Sl no**| Name|**Photo**|**Hobbies**|**Address**|**Contact**|
 |-----|----|-----|-------|-------|-------|
 |01|Samarth SK |hahj|Gaming,Talking 🥇 |Belagavi|9449479402|
-|02|Sakshi |hfg|Dancing,cooking|Belagavi|636236126|
+|02|Sakshi |hfg|Dancing,cooking|Belagavi|6362436126|
 |03|Sandeep |hfhg|Sleeping|Vijayapur|8431674750|
 |04|Rudragouda|hghf|travelling|hukkeri|8792730033|

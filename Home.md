@@ -1,1 +1,2 @@
-Welcome to the e07repo wiki!.
+
+<img src="https://blog.darwinbox.com/hubfs/Blog%20Image-2.png" height=600px\>
